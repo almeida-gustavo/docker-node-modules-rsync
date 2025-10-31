@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    volumes:
+      - ./src:/node/app # Criando o bind mount
+    ports:
+      - "3000:3000"
+    command: sh /node/scripts/start.sh
